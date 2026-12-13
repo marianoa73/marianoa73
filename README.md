@@ -11,7 +11,7 @@ documented. Here I share how I do it and what I have learned along the way, in c
 
 | Case | What it shows | Built with |
 |---|---|---|
-| [AI Split Raspberry Pi](https://github.com/marianoa73/ai-split-raspberry-pi) | Modular split of tasks between three AI assistants and a self-hosted model on a Raspberry Pi: model choice, human validation, monitoring, failures and recovery | Raspberry Pi, tmux, k3s, Caddy |
+| [AI Split Raspberry Pi](https://github.com/marianoa73/ai-split-raspberry-pi) | Modular split of tasks between four AI assistants and a self-hosted model on a Raspberry Pi and a mini PC: model choice, human validation, browser actions, monitoring, failures and recovery | Raspberry Pi, tmux, Docker, Caddy |
 | [Family Savings](https://github.com/marianoa73/family-savings) | A small family bank web app that teaches kids to save: achievements with a visible reward, adult approval, goals and withdrawals | PHP, MariaDB |
 | [AI Animated Shorts](https://github.com/marianoa73/ai-animated-shorts) | 3D animated shorts produced on self-owned hardware: voices cloned from your own samples, automatic audio checking with Whisper, three.js rendering and human review before publishing | Docker, Whisper, three.js |
 | [AI Video Edit & Shorts](https://github.com/marianoa73/ai-video-edit-and-shorts) | Private editing of long talking-head videos: a cut list a person approves before rendering, a hardware proposal, time estimates with their assumptions and shorts proposed from the same take. | FFmpeg, faster-whisper, Python |
